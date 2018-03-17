@@ -23,7 +23,7 @@
     3.4. search solidity and install <br/>
 
 4. clone ethereum <br/>
-    4.1. **path is GOPATH/src/github.com/ethereum/** << important
-      4.1.1. if you get error "gcc":executable file not found in %PATH%, install MinGW (https://sourceforge.net/projects/mingw-w64/?source=typ_redirect)
-      4.1.2. configure environment variable
+    4.1. **path is GOPATH/src/github.com/ethereum/** << important <br/>
+      4.1.1. if you get error "gcc":executable file not found in %PATH%, install MinGW (https://sourceforge.net/projects/mingw-w64/?source=typ_redirect) <br/>
+      4.1.2. configure environment variable <br/>
     4.2. go install -v ./...
