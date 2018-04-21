@@ -1,0 +1,90 @@
+1. 
+
+
+
+2. 접근 제어자
+* public : 외부에서 호출 가능. <br/>
+접근 제어자를 명시하지 않은 함수는 public으로 선언됨 <br/>
+public으로 상태 변수 선언 시 자동으로 getter 함수 생성 <br/>
+* internal : 상속 받은 계약에서만 호출 가능 <br/>
+접근 제어자를 명시하지 않은 상태 변수는 internal로 선언됨 <br/>
+* private : 해당 계약에서만 호출 가능 <br/>
+상속 받은 계약도 호출 불가 <br/>
+* external : 인터페이스의 함수 <br/>
+external로 선언한 상태 변수/함수의 경우 내부이세 호출 불가.
+
+3. 수수료(gas)
+함수를 실행할 때 수수료가 듬.
+```
+string message = "hello solidity";
+function setMessage() public {
+   uint count = 10;  // 128614 gas 소모
+// uint count = 100; // 1093133 gas 소모
+   for(uint i=0; i<count; i++) {
+    message = "hello transaction";
+   }
+}
+```
+
+
+
+
+3. View 함수
+* 수수료(gas)가 들지 않음.
+* 상태를 변경하지 않음. (데이터를 읽을 순 있되 수정 불가 == readOnly)
+```
+uint year = 2018;
+function test() public view returns (uint) {
+  return year/100;
+}
+```
+
+4. Pure 함수
+* 수수료(gas)가 들지 않음.
+* 블록체인 네트워크에 기록된 데이터에 일절 접근하지 않음.
+* 파라미터로 주어지지 않은 상태 변수는 읽거나 쓸 수 없음.
+```
+function test(uint year) public pure returns (uint) {
+  return year/100;
+}
+```
+
+5. Structs (구조체)
+* 다양한 자료형을 묶어서 관리 (C언어의 구조체와 동일)
+```
+struct Person {
+  string name;
+  uint age;
+  address wallet;
+}
+
+Person p = Person("mos",25,0xfe3...);
+p.age += 1;
+```
+
+6. 맵핑 (mapping)
+* <Key, Value> 형태의 자료구조
+```
+mapping (address => uint) public balances; // key : address , value : uint
+
+function open(uint _balance) public {
+  balances[msg.sender] = _balance;
+}
+```
+
+7. 이벤트 (event)
+* 계약이 수행된 정보는 트랜잭션으로 남음. 이 트랜잭션에 기록하고 싶은 사항이 있다면 이벤트를 사용.
+```
+// indexed 키워드가 붙은 데이터는 log 검색 시 사용할 수 있음.
+event BuySomethings(
+  address indexed _buyer,
+  uint256 _value
+);
+
+function buy() payable public {
+  seller.transfer(msg.value);
+  BuySomethings(msg.sender, msg.value);
+}
+```
+
+8. 오류처리 (Error Handling)
