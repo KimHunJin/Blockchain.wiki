@@ -1,16 +1,15 @@
 ## needs file in Windows
 > python, npm, node-v8, c++
 
+## make dApp
+```
+npm install truffle-hdwallet-provider, web3
+```
 
 ### CL.exe not found error
 1. install visual studio community
 2. c++ install
 
-
-## make dApp
-```
-npm install truffle-hdwallet-provider, web3
-```
 1. new projcet
 ```
 vi deploy.js
