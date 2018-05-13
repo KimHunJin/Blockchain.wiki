@@ -10,7 +10,13 @@ npm install truffle-hdwallet-provider, web3
 1. install visual studio community
 2. c++ install
 
-### project make
+## make address
+[infura.io](https://infura.io)
+1. getStarted for Free
+2. sign up
+3. Rinkeby in choose a network
+
+## project make
 ```
 vi deploy.js
 ```
@@ -20,8 +26,8 @@ const Web3 = require('web3')
 const {interface, bytecode} = require('./complie')
 
 const provider = new HDWalletProvider(
-    'bind scene visa pretty royal wrist cruise digital labor have ecology aunt',
-    'https://rinkeby.infura.io/K3xRqjvp7zmbtoswfDjf'
+ 'MetaMask Seed Words',
+ 'address'
 )
 const web3 = new Web3(provider)
 
