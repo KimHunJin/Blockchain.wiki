@@ -10,7 +10,7 @@ npm install truffle-hdwallet-provider, web3
 1. install visual studio community
 2. c++ install
 
-1. new projcet
+### project make
 ```
 vi deploy.js
 ```
