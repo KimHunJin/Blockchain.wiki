@@ -3,7 +3,8 @@
 
 ## make dApp
 ```
-npm install truffle-hdwallet-provider, web3
+npm install truffle-hdwallet-provider
+npm install web3
 ```
 
 ### CL.exe not found error
