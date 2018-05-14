@@ -24,7 +24,7 @@ vi deploy.js
 ```
 const HDWalletProvider = require('truffle-hdwallet-provider')
 const Web3 = require('web3')
-const {interface, bytecode} = require('./complie')
+// const {interface, bytecode} = require('./complie')
 
 const provider = new HDWalletProvider(
  'MetaMask Seed Words',
@@ -49,4 +49,8 @@ const deploy = async () => {
 }
 
 deploy()
+```
+
+```
+node deploy.js
 ```
