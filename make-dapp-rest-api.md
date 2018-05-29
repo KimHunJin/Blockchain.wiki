@@ -34,7 +34,7 @@ npm install express-generator -g // install express framework
 6. sign in your twitter
 
 7. posted your ethereum address
- <br/>Requesting faucet funds into <your address> on the #Rinkeby #Ethereum test network.
+ <br/>Requesting faucet funds into <your metamask rinkeby testnet address> on the #Rinkeby #Ethereum test network.
 
 8. copy the post's URL and paste in faucet
 
