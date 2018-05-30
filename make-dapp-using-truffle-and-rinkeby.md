@@ -7,7 +7,7 @@ npm install truffle-hdwallet-provider
 npm install web3
 ```
 
-### Can't find Python executable "python" after installing error
+### Can't find Python executable "python" after installing ~~ error
 install python 2.7 cause node-gyp will only run on the 2.x version of Python.
 
 ### CL.exe not found error
