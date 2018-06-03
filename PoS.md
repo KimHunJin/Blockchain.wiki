@@ -1,4 +1,4 @@
-PoS (Proof of Stake)
+PoS (Proof of Stake) : 지분 증명 방식
 
 1. 채굴 X -> 많은 자산을 투자한 사람이 이득
 
