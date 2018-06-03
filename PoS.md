@@ -7,3 +7,5 @@ PoS (Proof of Stake) : 지분 증명 방식
 3. 많은 투자금이 배팅된 블록으로 증명이 됨
 
 nothing at stake problem : 잃을게 없다.
+
+장거리 공격
